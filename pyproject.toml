@@ -6,7 +6,7 @@ requires-python = ">=3.14,<3.16"
 dependencies = []
 
 [dependency-groups]
-dev = ["tclint==0.9.0", "shellcheck-py==0.11.0.1"]
+dev = ["tclint==0.9.0", "shellcheck-py==0.12.0.1"]
 
 [tool.uv]
 package = false
