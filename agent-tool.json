@@ -33,5 +33,10 @@
       "main"
     ],
     "maxLength": null
+  },
+  "skills": {
+    "profiles": [
+      "core"
+    ]
   }
 }
